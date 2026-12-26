@@ -1,0 +1,13 @@
+# Unified compatible dependencies for FSM, MediaPipe + Bi-LSTM, and YOLOv8.
+# Note: torch and torchvision (CPU builds) are installed first by setup_env.ps1 via
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.24.0,<2.0.0
+protobuf>=4.25.0,<5.0.0
+mediapipe==0.10.21
+opencv-python>=4.8.0,<4.12.0
+ultralytics>=8.0.0
+PySide6>=6.6.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+PyYAML>=6.0
+

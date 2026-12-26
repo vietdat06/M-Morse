@@ -1,0 +1,7 @@
+path: D:/Source Code Mã Morse/yolo_morse_hand/yolo_morse_hand/dataset
+train: images/train
+val: images/val
+names:
+  0: fist
+  1: palm
+  2: ok

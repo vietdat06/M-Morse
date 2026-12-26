@@ -1,0 +1,23 @@
+{
+  "active_model": "yolov8",
+  "device": "auto",
+  "camera_index": 0,
+  "camera_width": 640,
+  "camera_height": 480,
+  "yolo_conf": 0.55,
+  "yolo_imgsz": 416,
+  "yolo_max_det": 1,
+  "yolo_half": true,
+  "stgcn_seq_len": 24,
+  "stgcn_conf": 0.6,
+  "stgcn_min_valid_ratio": 0.5,
+  "stgcn_base_channels": 64,
+  "stgcn_dropout": 0.25,
+  "smoothing_window": 5,
+  "smoothing_min_votes": 3,
+  "release_frames": 4,
+  "cooldown_sec": 0.35,
+  "enable_audio": true,
+  "yolo_weights": "D:\\Source Code Mã Morse\\yolo_morse_hand\\yolo_morse_hand\\runs\\detect\\hand_morse_model\\weights\\best.pt",
+  "stgcn_weights": "D:\\Source Code Mã Morse\\yolo_morse_hand\\yolo_morse_hand\\weights\\stgcn\\best_stgcn.pth"
+}

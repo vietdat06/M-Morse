@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "D:\\Source Code Mã Morse\\yolo_morse_hand\\yolo_morse_hand\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "0a0cd38fe8f9b5818f9cbdba2044811f923d3bcb3aa3ea819eaf7f6028a63bad",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

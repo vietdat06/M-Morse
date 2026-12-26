@@ -1,0 +1,6 @@
+.venv/
+.python_portable/
+__pycache__/
+*.py[cod]
+*.cache
+yolo_morse_hand/**/outputs/logs/
